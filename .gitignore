@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+data/
+*.json
+*.xlsx
+*.docx
+*.png
+*.csv
